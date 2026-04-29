@@ -1,0 +1,185 @@
+.page {
+    min-height: 100vh;
+    background: #f8f8f6;
+    padding: 36px 0 52px;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.title {
+    margin: 0;
+    font-size: 42px;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: #010101;
+}
+
+.backLink {
+    color: #3d5f24;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.backLink:hover {
+    text-decoration: underline;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.categoryBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #000000;
+    background: #ffffff;
+    border-radius: 999px;
+    padding: 7px 12px;
+}
+
+.statusDot {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.statusOpen {
+    color: #C4FF3E;
+}
+
+.statusSolved {
+    color: #A7A4A3;
+}
+
+.cardTitle {
+    margin: 0;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.cardTitleSolved {
+    color: #bcbcbc;
+    text-decoration: line-through;
+}
+
+.cardDesc {
+    margin: 0;
+    color: #d7d7d7;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.cardDescSolved {
+    color: #9c9c9c;
+}
+
+.meta {
+    display: flex;
+    gap: 14px;
+    color: #A7A4A3;
+    font-size: 12px;
+}
+
+.actions {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 8px;
+    display: flex;
+    gap: 14px;
+}
+
+.actionLink {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #A7A4A3;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0;
+}
+
+.actionLink:hover {
+    color: #ffffff;
+}
+
+.infoState {
+    color: #3c3c35;
+    margin: 0;
+}
+
+.errorState {
+    color: #c53030;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .page {
+        padding: 24px 0 36px;
+    }
+
+    .title {
+        font-size: 30px;
+    }
+
+    .headerRow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 24px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .cardTitle {
+        font-size: 16px;
+    }
+
+    .meta {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}

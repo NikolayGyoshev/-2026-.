@@ -1,0 +1,173 @@
+.header {
+    padding: 34px 0 37px;
+    position: relative;
+    z-index: 10;
+    background-color: transparent;
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.leftSection {
+    display: flex;
+    align-items: center;
+    gap: 39px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    text-decoration: none;
+}
+
+.logoBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px var(--space-2);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-primary);
+    color: var(--color-text-body);
+    font-size: 17px;
+    font-weight: var(--font-weight-extrabold);
+    line-height: normal;
+    letter-spacing: -0.5px;
+}
+
+.logoText {
+    color: var(--color-text-body);
+    font-size: 17px;
+    font-weight: var(--font-weight-extrabold);
+    line-height: normal;
+    letter-spacing: -0.5px;
+}
+
+.nav {
+    display: flex;
+}
+
+.navList {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-5);
+    background-color: var(--color-surface-soft);
+    border-radius: var(--radius-pill);
+    list-style: none;
+    margin: 0;
+}
+
+.navLink {
+    color: var(--color-text-body);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-body);
+    letter-spacing: 0.25px;
+    text-decoration: none;
+    transition: opacity var(--transition-base);
+}
+
+.navLink:hover {
+    opacity: 0.6;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.profileButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: var(--color-surface-soft);
+    border-radius: var(--radius-pill);
+    border: none;
+    cursor: pointer;
+    transition: background-color var(--transition-base);
+}
+
+.profileButton:hover {
+    background-color: var(--color-surface-hover);
+}
+
+.profileBadge {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-primary);
+    color: var(--color-text-body);
+    font-size: 14px;
+    font-weight: var(--font-weight-bold);
+    line-height: 1;
+}
+
+.ctaButton {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-4) var(--space-3) var(--space-5);
+    background-color: var(--color-surface-soft);
+    border-radius: var(--radius-pill);
+    color: var(--color-text-body);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    line-height: 20px;
+    text-decoration: none;
+    transition: background-color var(--transition-base);
+}
+
+.ctaButton:hover {
+    background-color: var(--color-surface-hover);
+}
+
+.ctaIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2);
+    background-color: var(--color-primary);
+    border-radius: var(--radius-pill);
+    color: var(--color-text-body);
+}
+
+.ctaIcon img {
+    width: 12px;
+    height: 12px;
+    display: block;
+    object-fit: contain;
+}
+
+@media (max-width: 900px) {
+    .nav {
+        display: none;
+    }
+
+    .header {
+        padding: 20px 0 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 14px 0 16px;
+    }
+
+    .ctaButton span:first-child {
+        display: none;
+    }
+
+    .ctaButton {
+        padding: var(--space-3);
+    }
+}

@@ -1,0 +1,107 @@
+.heroWrapper {
+	position: relative;
+}
+
+.successCard {
+	position: absolute;
+	left: 50%;
+	transform: translateX(-44%);
+	top: 265px;
+	width: min(760px, calc(100% - 48px));
+	background: #c4ff3e;
+	border-radius: 32px;
+	padding: 24px 30px 28px;
+	z-index: 30;
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.successTag {
+	margin: 0;
+	font-family: var(--font-family-base);
+	font-size: 0.875rem;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	font-weight: 700;
+	color: #4f5e18;
+}
+
+.successTitle {
+	margin: 8px 0 4px;
+	font-family: var(--font-family-heading);
+	font-size: 3.9rem;
+	line-height: 1.04;
+	letter-spacing: -0.04em;
+	font-weight: 800;
+	color: #050505;
+}
+
+.successSubtitle {
+	margin: 0;
+	font-family: var(--font-family-base);
+	font-size: 2.125rem;
+	line-height: 1.2;
+	color: #4f5e18;
+}
+
+.successButton {
+	margin-top: 18px;
+	border: none;
+	background: #ffffff;
+	border-radius: 20px;
+	padding: 10px 18px;
+	font-family: var(--font-family-base);
+	font-size: 2rem;
+	line-height: 1;
+	font-weight: 700;
+	color: #000000;
+	cursor: pointer;
+}
+
+.successButton:hover {
+	background: #f4f4f4;
+}
+
+@media (max-width: 1100px) {
+	.successCard {
+		transform: translateX(-50%);
+		top: 290px;
+		width: min(700px, calc(100% - 28px));
+	}
+
+	.successTitle {
+		font-size: 3.1rem;
+	}
+
+	.successSubtitle {
+		font-size: 1.55rem;
+	}
+
+	.successButton {
+		font-size: 1.4rem;
+	}
+}
+
+@media (max-width: 760px) {
+	.successCard {
+		top: 250px;
+		border-radius: 24px;
+		padding: 18px 18px 20px;
+	}
+
+	.successTag {
+		font-size: 0.625rem;
+	}
+
+	.successTitle {
+		font-size: 2.1rem;
+	}
+
+	.successSubtitle {
+		font-size: 1.1rem;
+	}
+
+	.successButton {
+		font-size: 1.1rem;
+		border-radius: 16px;
+	}
+}

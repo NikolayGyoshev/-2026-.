@@ -1,0 +1,134 @@
+.page {
+    padding-block: 24px 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: #f4f4ec;
+    border: 1px solid #e4e4d5;
+    border-radius: 24px;
+    padding: 24px;
+}
+
+.title {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.1;
+}
+
+.subtitle {
+    margin: 8px 0 0;
+    color: #626262;
+}
+
+.form {
+    margin-top: 18px;
+    display: grid;
+    gap: 12px;
+    max-width: 520px;
+}
+
+.field {
+    display: grid;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.input {
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid #c9c9be;
+    padding: 0 12px;
+    font-size: 15px;
+}
+
+.checkboxRow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.button {
+    border: none;
+    border-radius: 999px;
+    background: #111111;
+    color: #ffffff;
+    height: 42px;
+    padding: 0 18px;
+    width: fit-content;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.error {
+    margin: 12px 0 0;
+    color: #c93434;
+    font-weight: 600;
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.block {
+    background: #ffffff;
+    border: 1px solid #e7e7dc;
+    border-radius: 20px;
+    padding: 18px;
+}
+
+.blockTitle {
+    margin: 0;
+    font-size: 24px;
+}
+
+.total {
+    margin: 8px 0 0;
+    font-weight: 700;
+}
+
+.list {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+
+.listItem {
+    border: 1px solid #ededed;
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: grid;
+    gap: 4px;
+}
+
+.listItem span {
+    color: #676767;
+    font-size: 13px;
+}
+
+.empty {
+    margin: 12px 0 0;
+    color: #666666;
+}
+
+@media (max-width: 900px) {
+    .results {
+        grid-template-columns: 1fr;
+    }
+
+    .title {
+        font-size: 34px;
+    }
+}

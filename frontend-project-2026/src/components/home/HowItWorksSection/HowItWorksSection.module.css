@@ -1,0 +1,208 @@
+.section {
+    padding-block: 101px 68px;
+    width: 100%;
+    background: transparent;
+}
+
+.container {
+    background: #000000;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 48px;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 1344px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tagline {
+    color: #999999;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    margin: 0;
+}
+
+.title {
+    color: #ffffff;
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.45px;
+    margin: 0;
+}
+
+.cardsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    width: 100%;
+}
+
+.card {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 280px;
+    transition: all var(--transition-base);
+    position: relative;
+}
+
+.card:hover {
+    border-color: var(--color-primary);
+    background: linear-gradient(135deg, rgba(196, 255, 62, 0.08) 0%, rgba(196, 255, 62, 0.03) 100%);
+    transform: translateY(-4px);
+}
+
+.numberBadge {
+    font-size: 56px;
+    font-weight: 800;
+    color: var(--color-primary);
+    line-height: 1;
+    margin: 0;
+}
+
+.cardTitle {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #ffffff;
+    margin: 0;
+}
+
+.cardDescription {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #b8b8b8;
+    margin: 0;
+    flex-grow: 1;
+}
+
+/* ── Tablet Responsive ──────────────────────────────────────── */
+@media (max-width: 1200px) {
+    .container {
+        padding: 48px;
+        gap: 36px;
+    }
+
+    .title {
+        font-size: 48px;
+    }
+
+    .cardsGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .card {
+        padding: 28px 20px;
+        min-height: 260px;
+    }
+
+    .numberBadge {
+        font-size: 48px;
+    }
+
+    .cardTitle {
+        font-size: 18px;
+    }
+}
+
+/* ── Small Tablet/Large Mobile ──────────────────────────────────────── */
+@media (max-width: 768px) {
+    .section {
+        padding-block: 60px 40px;
+    }
+
+    .container {
+        padding: 40px 32px;
+        gap: 32px;
+        border-radius: 32px;
+    }
+
+    .title {
+        font-size: 38px;
+        line-height: 1.15;
+    }
+
+    .cardsGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .card {
+        padding: 24px 18px;
+        min-height: 240px;
+    }
+
+    .numberBadge {
+        font-size: 40px;
+    }
+
+    .cardTitle {
+        font-size: 16px;
+    }
+
+    .cardDescription {
+        font-size: 13px;
+    }
+}
+
+/* ── Mobile ──────────────────────────────────────── */
+@media (max-width: 480px) {
+    .section {
+        padding-block: 48px 32px;
+    }
+
+    .container {
+        padding: 32px 20px;
+        gap: 28px;
+        border-radius: 28px;
+    }
+
+    .header {
+        gap: 12px;
+    }
+
+    .title {
+        font-size: 32px;
+        letter-spacing: -0.5px;
+    }
+
+    .cardsGrid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .card {
+        padding: 20px 16px;
+        min-height: auto;
+        gap: 16px;
+    }
+
+    .numberBadge {
+        font-size: 36px;
+    }
+
+    .cardTitle {
+        font-size: 15px;
+    }
+
+    .cardDescription {
+        font-size: 12px;
+    }
+}

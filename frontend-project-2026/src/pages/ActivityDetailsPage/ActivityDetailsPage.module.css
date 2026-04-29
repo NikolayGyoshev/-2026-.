@@ -1,0 +1,1275 @@
+.pageWrapper {
+    background-color: #f7f7f5;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.heroBackground {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(100deg, transparent 78%, rgba(181, 239, 68, 0.45) 78.8%, transparent 79.6%, transparent 84%, rgba(181, 239, 68, 0.38) 84.8%, transparent 85.6%, transparent 89.5%, rgba(181, 239, 68, 0.28) 90.2%, transparent 90.9%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.mainContent {
+    position: relative;
+    z-index: 1;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px 72px;
+    display: flex;
+    flex-direction: column;
+}
+
+.loadingState,
+.errorState {
+    margin: 80px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #3c3c35;
+}
+
+.errorState {
+    color: #b12424;
+}
+
+.headerLayout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 22px;
+}
+
+.headerLeft {
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.title {
+    margin: 0;
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: #090909;
+}
+
+.description {
+    margin: 0;
+    font-size: 30px;
+    line-height: 1.22;
+    color: #4a4a43;
+}
+
+.headerRight {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.badgesRow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    border: 1px solid rgba(1, 1, 1, 0.08);
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.badgeStatus {
+    background: #010101;
+    color: #c4ff3e;
+}
+
+.badgeType {
+    background: #c4ff3e;
+    color: #25340b;
+}
+
+.badgeSubcategory,
+.badgeParticipants {
+    background: #f1f1ed;
+    color: #5d5d54;
+}
+
+.commentsBadgeTop {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    border: 1px solid rgba(1, 1, 1, 0.1);
+    background: #fbfbf8;
+    color: #72726b;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.ctaBar {
+    margin-top: 22px;
+    background: #050505;
+    border-radius: 999px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btnPrimary {
+    background-color: #c4ff3e;
+    border: none;
+    border-radius: 999px;
+    padding: 12px 14px 12px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #010101;
+    cursor: pointer;
+}
+
+.btnIconWrapper {
+    background-color: #ffffff;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btnIcon {
+    width: 10px;
+    height: 10px;
+    display: block;
+}
+
+.btnOutline {
+    background: transparent;
+    border: 1px solid #c4ff3e;
+    border-radius: 999px;
+    padding: 11px 22px;
+    color: #c4ff3e;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btnLink {
+    background: transparent;
+    border: none;
+    color: #c4ff3e;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0 8px;
+}
+
+.heroImageContainer {
+    width: 100%;
+    height: 280px;
+    border-radius: 140px;
+    overflow: hidden;
+    margin-top: 14px;
+    border: 1px solid rgba(1, 1, 1, 0.08);
+    background: #d8d8d2;
+}
+
+.heroImagePlaceholder {
+    width: 100%;
+    height: 100%;
+}
+
+.heroImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contentGrid {
+    margin-top: 34px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.mainColumn {
+    min-width: 0;
+}
+
+.sidebarColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contentCard {
+    background: #efefee;
+    border-radius: 24px;
+    border: 1px solid rgba(1, 1, 1, 0.06);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.placeholderBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contentTitle {
+    margin: 0;
+    font-size: 36px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    color: #121212;
+}
+
+.contentParagraph {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #52524b;
+}
+
+.highlightList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.highlightItem {
+    position: relative;
+    padding-left: 22px;
+    font-size: 16px;
+    line-height: 1.45;
+    color: #3f3f39;
+}
+
+.highlightItem::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #c4ff3e;
+}
+
+.divider {
+    border: none;
+    height: 1px;
+    background: rgba(1, 1, 1, 0.12);
+    margin: 0;
+}
+
+.discussionHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.discussionTitle {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: -0.02em;
+}
+
+.commentsCount {
+    border-radius: 999px;
+    background: #f8f8f5;
+    border: 1px solid rgba(1, 1, 1, 0.1);
+    padding: 5px 12px;
+    font-size: 11px;
+    color: #6c6c65;
+    font-weight: 700;
+}
+
+.commentForm {
+    border: 1px solid rgba(1, 1, 1, 0.1);
+    border-radius: 16px;
+    padding: 12px;
+    background: #f7f7f4;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.commentFormRow {
+    display: flex;
+    gap: 8px;
+}
+
+.commentInput,
+.commentTextarea {
+    width: 100%;
+    border: 1px solid rgba(1, 1, 1, 0.15);
+    border-radius: 12px;
+    background: #ffffff;
+    color: #252520;
+    font-size: 14px;
+    padding: 10px 12px;
+    outline: none;
+}
+
+.commentTextarea {
+    min-height: 72px;
+    resize: vertical;
+}
+
+.commentSubmitBtn {
+    border: none;
+    border-radius: 12px;
+    background: #c4ff3e;
+    color: #101010;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.commentSubmitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.commentError {
+    margin: 0;
+    color: #b12424;
+    font-size: 13px;
+}
+
+.commentsList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.commentItem {
+    border: 1px solid rgba(1, 1, 1, 0.1);
+    border-radius: 14px;
+    padding: 12px 14px;
+    background: #f8f8f7;
+}
+
+.commentHead {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+}
+
+.commentHead strong {
+    color: #111111;
+}
+
+.commentHead span {
+    color: #6f6f67;
+    font-size: 12px;
+}
+
+.organizerBadge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 3px 8px;
+    background: #ecf7d0;
+    color: #2d4d12;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.commentTime {
+    color: #7f7f77;
+}
+
+.commentItem p {
+    margin: 8px 0 0;
+    color: #41413b;
+    line-height: 1.45;
+}
+
+.commentMeta {
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #66665f;
+}
+
+.commentActions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.commentActionBtn {
+    border: none;
+    background: transparent;
+    color: #66665f;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.commentActionLiked {
+    color: #356f14;
+    font-weight: 700;
+}
+
+.replyForm {
+    margin-top: 10px;
+    border-left: 2px solid rgba(1, 1, 1, 0.12);
+    padding-left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.replyActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.replyCancelBtn {
+    border: 1px solid rgba(1, 1, 1, 0.2);
+    border-radius: 12px;
+    background: #ffffff;
+    color: #4a4a43;
+    font-size: 14px;
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+.repliesList {
+    margin-top: 10px;
+    border-left: 2px solid rgba(1, 1, 1, 0.1);
+    padding-left: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.replyItem {
+    border: 1px solid rgba(1, 1, 1, 0.08);
+    border-radius: 12px;
+    padding: 10px 12px;
+    background: #fcfcfa;
+}
+
+.replyItem p {
+    margin: 8px 0 0;
+    color: #41413b;
+    line-height: 1.45;
+}
+
+.placeholderText {
+    margin: 0;
+    border-radius: 12px;
+    border: 1px dashed #d4d4cd;
+    background: #f6f6f2;
+    padding: 14px;
+    color: #6a6a62;
+    font-style: italic;
+}
+
+.detailsCard {
+    background: #efefee;
+    border-radius: 24px;
+    border: 1px solid rgba(1, 1, 1, 0.06);
+    padding: 16px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebarEyebrow {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.volunteerCard {
+    background: #050505;
+    color: #ffffff;
+    border-radius: 28px;
+    padding: 26px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.volunteerTitle {
+    margin: 0;
+    font-size: 26px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+}
+
+.volunteerTitle span {
+    color: #c4ff3e;
+}
+
+.volunteerText {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.volunteerBtn,
+.donateNowBtn {
+    border: none;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.volunteerBtn {
+    background: #c4ff3e;
+    color: #050505;
+    padding: 14px 18px;
+}
+
+.volunteerBtnIcon,
+.donateNowIcon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #171717;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.volunteerMeta {
+    margin: 0;
+    text-align: center;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.donationCard {
+    background: #c4ff3e;
+    color: #101010;
+    border-radius: 28px;
+    padding: 26px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.donationTitle {
+    margin: 0;
+    font-size: 26px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+}
+
+.donationText {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: rgba(16, 16, 16, 0.62);
+}
+
+.donationGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.donationAmountBtn {
+    border: none;
+    border-radius: 16px;
+    background: rgba(167, 214, 40, 0.45);
+    color: #111111;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 10px;
+    cursor: pointer;
+}
+
+.donationAmountBtnActive {
+    background: #050505;
+    color: #ffffff;
+}
+
+.donationInput {
+    width: 100%;
+    border: 1px solid rgba(17, 17, 17, 0.2);
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #101010;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.donationInput:focus {
+    outline: 2px solid rgba(16, 16, 16, 0.25);
+    outline-offset: 1px;
+}
+
+.donateNowBtn {
+    width: 100%;
+    background: #050505;
+    color: #ffffff;
+    padding: 14px 18px;
+}
+
+.donateNowBtn:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+.donationMessage {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    color: rgba(16, 16, 16, 0.72);
+}
+
+.donationSuccessOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(21, 21, 21, 0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 40;
+}
+
+.donationSuccessCard {
+    width: min(100%, 560px);
+    background: #c4ff3e;
+    border-radius: 28px;
+    padding: 18px 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+.donationSuccessTag {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #4e6114;
+}
+
+.donationSuccessTitle {
+    margin: 0;
+    font-size: 64px;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+    color: #090909;
+}
+
+.donationSuccessButton {
+    border: none;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #050505;
+    padding: 10px 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.volunteerOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 17, 17, 0.42);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 45;
+}
+
+.volunteerModal {
+    width: min(100%, 1180px);
+    background: #ffffff;
+    border-radius: 32px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 440px minmax(0, 1fr);
+    gap: 28px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+}
+
+.volunteerModalMedia {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.volunteerModalImage {
+    width: 100%;
+    aspect-ratio: 1.26;
+    object-fit: cover;
+    border-radius: 28px;
+}
+
+.volunteerModalTextBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.volunteerModalTitle {
+    margin: 0;
+    font-size: 48px;
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    color: #34380e;
+}
+
+.volunteerModalText {
+    margin: 0;
+    color: #73736c;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.volunteerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.volunteerField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.volunteerLabel {
+    color: #6b6b63;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.volunteerLabel strong {
+    color: #d2553d;
+}
+
+.volunteerInput {
+    width: 100%;
+    border: 1px solid #d8db8b;
+    background: #f5f891;
+    color: #515146;
+    border-radius: 999px;
+    padding: 16px 18px;
+    font-size: 16px;
+    outline: none;
+}
+
+.volunteerInput::placeholder {
+    color: #b1b588;
+}
+
+.volunteerError {
+    margin: 0;
+    color: #b12424;
+    font-size: 14px;
+}
+
+.volunteerSubmitBtn {
+    margin-top: 8px;
+    border: none;
+    border-radius: 999px;
+    background: #c4ff3e;
+    color: #111111;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 18px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.volunteerSubmitBtn:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+.volunteerSubmitIcon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.volunteerCloseBtn {
+    border: none;
+    background: transparent;
+    color: #7c7c75;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: center;
+}
+
+.detailsTitle {
+    margin: 0 0 6px;
+    font-size: 28px;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: #141414;
+}
+
+.detailRow {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid rgba(1, 1, 1, 0.08);
+    padding: 8px 0;
+}
+
+.detailIcon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #e3e3de;
+    color: #75756e;
+    font-size: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.detailBody {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.detailLabel {
+    margin: 0;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #8a8a83;
+    font-weight: 700;
+}
+
+.detailValue {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.35;
+    color: #20201d;
+    font-weight: 700;
+}
+
+.participantsBlock {
+    padding-top: 2px;
+}
+
+.participantsHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #8a8a83;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.participantsHead strong {
+    color: #20201d;
+    font-size: 14px;
+}
+
+.participantsText {
+    margin: 5px 0 7px;
+    color: #73736d;
+    font-size: 12px;
+}
+
+.progressTrack {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: #dfdfda;
+    overflow: hidden;
+}
+
+.progressFill {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: #baf441;
+}
+
+.moreActivities {
+    margin-top: 86px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.moreTitle {
+    margin: 0;
+    font-size: 64px;
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+}
+
+.moreActivitiesList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.moreActivityItem {
+    position: relative;
+    min-height: 290px;
+    text-decoration: none;
+    background: #f1f1ef;
+    border: 1px solid rgba(1, 1, 1, 0.06);
+    border-radius: 20px;
+    padding: 18px 20px 72px;
+    color: inherit;
+    overflow: hidden;
+}
+
+.moreActivityTags {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.moreTag {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #e3e3e1;
+    color: #4d4d4b;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.moreActivityBody {
+    margin-top: 14px;
+    max-width: 760px;
+}
+
+.moreActivityBody h3 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+.moreActivityBody p {
+    margin: 10px 0 0;
+    color: #696961;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.moreActivityImageWrap {
+    margin-top: 14px;
+    width: 100%;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #dcdcd7;
+}
+
+.moreActivityImage {
+    width: 100%;
+    height: clamp(240px, 32vw, 360px);
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+}
+
+.moreActivityImage1 {
+    object-position: center 26%;
+}
+
+.moreActivityImage2 {
+    object-position: center 38%;
+}
+
+.moreActivityImage3 {
+    object-position: center 40%;
+}
+
+.moreActivityImage4 {
+    object-position: center 44%;
+}
+
+.moreActivityCta {
+    position: absolute;
+    right: 16px;
+    bottom: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: #141414;
+    border-radius: 999px;
+    padding: 8px 8px 8px 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.moreActivityCtaIcon {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #c4ff3e;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    line-height: 1;
+}
+
+@media (max-width: 1024px) {
+    .title {
+        font-size: 50px;
+    }
+
+    .description {
+        font-size: 24px;
+    }
+
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebarColumn {
+        order: -1;
+    }
+
+    .headerRight {
+        align-items: flex-start;
+    }
+
+    .badgesRow {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .mainContent {
+        padding: 0 18px 54px;
+    }
+
+    .title {
+        font-size: 40px;
+    }
+
+    .description {
+        font-size: 19px;
+    }
+
+    .ctaBar {
+        flex-direction: column;
+        border-radius: 30px;
+        align-items: stretch;
+        padding: 12px;
+    }
+
+    .btnPrimary,
+    .btnOutline,
+    .btnLink {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .heroImageContainer {
+        height: 210px;
+        border-radius: 34px;
+    }
+
+    .contentCard {
+        padding: 22px 18px;
+    }
+
+    .commentFormRow {
+        flex-direction: column;
+    }
+
+    .contentTitle {
+        font-size: 30px;
+    }
+
+    .moreTitle {
+        font-size: 44px;
+    }
+
+    .moreActivityItem {
+        min-height: 220px;
+        padding: 14px 14px 64px;
+    }
+
+    .moreActivityBody h3 {
+        font-size: 30px;
+    }
+
+    .moreActivityBody p {
+        font-size: 17px;
+    }
+
+    .moreActivityImage {
+        height: 240px;
+    }
+
+    .volunteerModal {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .volunteerModalTitle {
+        font-size: 36px;
+    }
+
+    .volunteerModalText {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mainContent {
+        padding: 0 12px 40px;
+    }
+
+    .title {
+        font-size: 34px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .heroImageContainer {
+        height: 170px;
+        border-radius: 24px;
+    }
+
+    .detailsTitle {
+        font-size: 24px;
+    }
+
+    .donationGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .donationSuccessCard {
+        padding: 14px;
+        border-radius: 22px;
+    }
+
+    .donationSuccessTitle {
+        font-size: 42px;
+    }
+
+    .donationSuccessButton {
+        font-size: 13px;
+    }
+
+    .volunteerOverlay {
+        padding: 12px;
+    }
+
+    .volunteerModal {
+        border-radius: 24px;
+        padding: 14px;
+    }
+
+    .volunteerModalImage {
+        border-radius: 20px;
+    }
+
+    .volunteerModalTitle {
+        font-size: 28px;
+    }
+
+    .volunteerInput {
+        padding: 14px 16px;
+        font-size: 15px;
+    }
+
+    .volunteerSubmitBtn {
+        font-size: 16px;
+        padding: 16px 18px;
+    }
+
+    .moreTitle {
+        font-size: 32px;
+    }
+
+    .moreActivitiesList {
+        gap: 12px;
+    }
+
+    .moreActivityBody h3 {
+        font-size: 24px;
+    }
+
+    .moreActivityBody p {
+        font-size: 15px;
+    }
+
+    .moreActivityImage {
+        height: 210px;
+    }
+
+    .moreTag {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+}

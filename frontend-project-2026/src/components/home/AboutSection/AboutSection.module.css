@@ -1,0 +1,264 @@
+.section {
+    padding-block: 101px 68px;
+    width: 100%;
+}
+
+.aboutBlock {
+    width: 100%;
+    gap: 148px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: minmax(320px, 1fr) 642px;
+    gap: 40px;
+    align-items: start;
+    width: 100%;
+}
+
+.leftCol {
+    display: flex;
+    flex-direction: column;
+    gap: 49px;
+    max-width: none;
+}
+
+/* ── Responsive ──────────────────────────────────────── */
+
+@media (max-width: 1000px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .rightCol {
+        width: 100%;
+        height: auto;
+    }
+
+    .rightItem {
+        width: 100%;
+    }
+
+    .aboutBlock {
+        gap: 60px;
+    }
+
+    .centerVisual {
+        height: 400px;
+    }
+}
+
+@media (max-width: 640px) {
+    .section {
+        padding-block: 60px 40px;
+    }
+
+    .aboutBlock {
+        gap: 40px;
+    }
+
+    .centerVisual {
+        height: 260px;
+    }
+
+    .initiativesCard {
+        width: 100%;
+        height: auto;
+        padding: 28px 24px;
+    }
+
+    .initiativesTitle {
+        font-size: 22px;
+        width: auto;
+        height: auto;
+    }
+
+    .rightItemText {
+        font-size: 16px;
+        white-space: normal;
+        height: auto;
+    }
+}
+
+.centerVisual {
+    display: none;
+}
+
+.centerVisualImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+.headerGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.taglineColor {
+    color: var(--color-text-secondary);
+}
+
+.titleColor {
+    color: var(--color-text-body);
+}
+
+.description {
+    color: var(--color-text-body);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.rightCol {
+    width: 642px;
+    height: 312px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+    transform: rotate(0deg);
+    opacity: 1;
+}
+
+.rightItem {
+    width: 642px;
+    height: 96px;
+    border-radius: 20px;
+    border: 1px solid rgba(1, 1, 1, 0.1);
+    padding: 20px 27px;
+    gap: 16px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    transform: rotate(0deg);
+    opacity: 1;
+}
+
+.rightItemCircle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #C4FF3E;
+    transform: rotate(0deg);
+    opacity: 1;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border: 1px solid rgba(1, 1, 1, 0.1);
+}
+
+.rightItemIcon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.rightItemText {
+    width: 186px;
+    height: 24px;
+    margin: 0;
+    color: var(--color-text-body);
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    transform: rotate(0deg);
+    opacity: 1;
+}
+
+.brandText {
+    text-transform: uppercase;
+}
+
+/* Initiatives Card */
+.initiativesCard {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 8px;
+    width: 450px;
+    height: 283px;
+    background: #ffffff;
+    border: 1px solid rgba(1, 1, 1, 0.1);
+    border-radius: 20px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+}
+
+.initiativesIconContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    width: 56px;
+    height: 56px;
+    background: #C4FF3E;
+    border-radius: 9999px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    position: relative;
+}
+
+.initiativesIcon {
+    width: 24px;
+    height: 24px;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+}
+
+.initiativesVector {
+    position: absolute;
+    left: 0%;
+    right: 0%;
+    top: -0.01%;
+    bottom: 0%;
+    background: #374957;
+}
+
+.initiativesTitle {
+    width: 370px;
+    height: 41px;
+    font-family: 'Manrope';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 135%;
+    letter-spacing: -0.01em;
+    color: #010101;
+    margin: 0;
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+.initiativesDesc {
+    width: 366px;
+    height: 42px;
+    font-family: 'Manrope';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0.15px;
+    color: #6B6B60;
+    margin: 0;
+    flex: none;
+    order: 2;
+    flex-grow: 0;
+}
